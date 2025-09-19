@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.icon{
+    display: none;
+   
+}
+.logo{
+    flex: 1;
+}
+.navbar{
+    display: flex;
+    flex: 2;
+}
+*{
+  padding:0;
+  margin:0;
+}
+
+
+@media (max-width: 600px) {
+  .navbar{
+    display: none;
+    position: absolute;  /* Keep the navbar above content */
+    top: 60px;  /* Adjust based on your icon's position */
+    left: 0;
+    width: 100%;
+    background: none;
+    padding: 20px;
+    gap: 15px;
+    border-radius: 10px;
+    z-index: 10; 
+  }
+   nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .icon{
+    display: flex;
+  }
+  .navbar.active{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+   .navbar.active ul {
+    flex-direction: column;
+   
+  }
+    .icon {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+    position: absolute;  /* Position the icon at the top-right */
+    right: 20px;         /* 20px from the right edge */
+    top: 20px;           /* 20px from the top */
+    z-index: 20;         /* Ensure icon stays on top */
+  }
+}
